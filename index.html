@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Acqua Marinne atacado</title>
+<meta name="claude:search" content="Site de vendas no atacado da Acqua Marinne, para empresas que criam ou revendem camarão. O visitante mergulha com o scroll pelas oito fases do camarão, da larva ao prato, escolhe produtos numa loja, calcula volumes, junta dúvidas e finaliza o pedido pelo WhatsApp. Visual em azul-mar, azul-marinho e laranja, com ondas e camarões animados.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071238);--ink:light-dark(#0b1c5a,#eef4ff);--soft:light-dark(#46527f,#adbbe6);--line:light-dark(#cdd9f0,#2a3a78);--zone:light-dark(#e2f4fd,#0e1d52);
+--navy:#0a2472;--deep:#061a55;--sky:#22b1ec;--or:#ff7a0a;--on:#0b1c5a;--u:78svh}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Exo 2",Figtree,sans-serif;font-weight:800;line-height:1.06;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(36px,4.9vw,64px)}h2{font-size:clamp(31px,4vw,50px)}h3{font-size:23px}
+p{margin:0;max-width:62ch}canvas{display:block;width:100%}
+.band{position:relative;padding:clamp(56px,8vw,112px) max(5vw,16px) clamp(130px,15vw,200px)}.in{max-width:1240px;margin:auto;position:relative}
+.lead{margin-top:14px;color:var(--soft)}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 24px;border:0;border-radius:25px;background:var(--or);color:#271000;font-weight:700;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{background:#ff9436;transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.o{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}.btn.w{background:#fff;color:var(--on)}.btn.w:hover{background:#e2f4fd}
+.btn svg{width:22px;height:22px;fill:currentColor;flex:none}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+header{position:sticky;top:0;z-index:9;background:#fff;color:var(--on);padding:6px max(5vw,16px);height:72px;border-bottom:3px solid var(--sky)}
+header .in{display:flex;align-items:center;gap:20px;height:100%}
+header>.in>a:first-child{margin-right:auto;display:block}header img{height:56px;width:auto;display:block}
+header nav{display:flex}header nav a{color:inherit;text-decoration:none;font-weight:600;padding:11px 12px;border-radius:22px;transition:background .2s}header nav a:hover{background:#d8f1fd}
+header .btn{min-height:44px;padding:8px 18px;white-space:nowrap}.n{min-width:24px;height:24px;line-height:24px;border-radius:12px;background:#271000;color:#fff;text-align:center;font-size:14px;padding:0 6px}
+#fill{position:absolute;left:0;bottom:-3px;height:3px;width:100%;background:var(--or);transform:scaleX(0);transform-origin:0 0}
+/* Mergulho */
+#trip{position:relative;height:calc(var(--u)*8.55 + 100svh - 72px);background:var(--sky)}
+#trip>i{position:absolute;top:calc(var(--u)*1.02)}
+.dive{position:sticky;top:72px;height:calc(100svh - 72px);min-height:480px;overflow:hidden}
+#sea{position:absolute;inset:0;height:100%}
+.hero,.ph{position:absolute;left:max(5vw,16px);width:min(500px,43vw)}
+.hero{top:46%;translate:0 -50%;color:var(--on)}.hero p{font-size:19px;margin:20px 0 26px;max-width:42ch}
+.ph{top:46%;translate:0 -50%;width:min(420px,40vw);background:#fff;color:var(--on);border-radius:24px;padding:28px;opacity:0;visibility:hidden;will-change:transform}
+.ph h2{font-size:38px}.ph p{margin:10px 0 18px}.ph dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 20px}
+dt{font-size:14px;color:#46527f}dd{margin:0;font-weight:700;line-height:1.25}
+.rail{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:20px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:end;color:#fff;opacity:0}
+.rail b{font:800 40px/1 "Exo 2",sans-serif;min-width:190px;background:var(--deep);border-radius:16px;padding:12px 18px}
+.rail div{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;background:var(--deep);border-radius:16px;padding:6px 10px}
+.rail button{background:none;border:0;padding:8px 4px;min-height:44px;font-size:14px;font-weight:600;color:#c9dcff;position:relative;border-radius:8px}
+.rail button::after{content:"";display:block;height:4px;border-radius:2px;margin-top:5px;background:linear-gradient(90deg,var(--or) var(--f,0%),#4d68bb var(--f,0%))}
+.rail button.on,.rail button:hover{color:#fff}
+/* Ondas entre seções */
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:clamp(70px,9vw,130px);overflow:hidden;pointer-events:none}
+.wave svg{position:absolute;bottom:0;left:0;width:200%;height:100%;animation:w 16s linear infinite}
+.wave svg:nth-child(2){animation-duration:11s;animation-direction:reverse}.wave svg:nth-child(3){animation-duration:20s}
+#loja{z-index:1}.up{bottom:auto;top:4px;translate:0 -100%}
+@keyframes w{to{transform:translateX(-50%)}}
+/* Loja */
+.who{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:32px 0}
+.who button{border:2px solid var(--line);background:none;border-radius:20px;padding:18px 22px;text-align:left;transition:.25s}
+.who button:hover{border-color:var(--sky)}.who strong{display:block;font:800 24px/1.15 "Exo 2",sans-serif}.who [aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:var(--on)}
+.stand{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px)}
+#tray{height:100%;min-height:440px;border-radius:24px}
+fieldset{border:0;padding:0;margin:0 0 20px}legend{font-weight:700;padding:0;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:46px;padding:8px 17px;border-radius:23px;border:2px solid var(--line);background:none;font-weight:600;transition:.2s}
+.chips button:hover{border-color:var(--sky)}.chips [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:2px solid var(--line);padding:16px 0}
+.big b{display:block;font:800 34px/1.05 "Exo 2",sans-serif}.big span,small{font-size:15px;color:var(--soft)}
+.qty{display:inline-flex;align-items:center;border:2px solid var(--line);border-radius:25px;height:50px;background:var(--bg)}
+.qty button{border:0;background:none;width:46px;height:46px;font-size:22px;font-weight:700;border-radius:23px}.qty button:hover{background:var(--zone)}
+.qty input{width:74px;border:0;background:none;text-align:center;font-weight:700;height:44px;appearance:textfield;border-radius:8px}.qty input::-webkit-inner-spin-button{display:none}
+.qty span{padding-right:16px;font-size:15px}
+.live{display:grid;grid-template-columns:1fr 1fr;gap:20px}.live article{background:var(--sky);color:var(--on);border-radius:24px;overflow:hidden}
+.live canvas{height:230px}.live article>div{padding:24px;background:var(--zone);color:var(--ink);display:grid;gap:14px;height:100%;align-content:start}
+[hidden]{display:none!important}.pop{animation:pop .5s cubic-bezier(.2,.9,.3,1.1)}@keyframes pop{from{opacity:0;transform:translateY(24px)}}
+/* Cálculo */
+.navy{background:var(--navy);color:#fff;--ink:#fff;--soft:#c3d3ff;--line:#3b56a8;--bg:#0a2472;--zone:#173689}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);margin-top:36px}.calc h3{margin-bottom:16px}
+label{font-weight:600;display:block}.f{display:block;width:100%;min-height:48px;margin-top:6px;padding:10px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:end;margin-bottom:20px}
+.bar{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:13px 0;border-top:1px solid var(--line)}
+.bar i{grid-column:1/-1;height:12px;background:var(--or);border-radius:6px;transition:width .5s}.bar b{font:800 28px/1.1 "Exo 2",sans-serif;display:block}
+.sm{min-height:44px;border-radius:22px;border:2px solid var(--line);background:none;font-weight:700;padding:6px 16px;transition:.2s}.sm:hover{border-color:var(--or)}
+.sub{font-weight:700;font-size:19px;margin-bottom:8px}
+.note{font-size:15px;color:var(--soft);margin-top:12px}
+/* Ponto */
+.or{background:var(--or);color:#271000}.or .lead{color:#271000}.fry{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+#fry{aspect-ratio:1.15}input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--navy)}.marks{display:flex;justify-content:space-between;font-size:15px;font-weight:600}
+output{display:block;margin-top:20px;min-height:124px}output b{display:block;font:800 32px/1.1 "Exo 2",sans-serif;margin-bottom:6px}
+/* Entrega */
+.road{position:relative;height:92px;margin-top:28px;border-bottom:6px solid var(--line)}.road::after{content:"";position:absolute;left:0;bottom:-6px;height:6px;width:100%;background:var(--or);transform:scaleX(var(--p,0));transform-origin:0 0}
+.road svg{position:absolute;bottom:0;left:calc((100% - 130px)*var(--p,0));width:130px}
+.way{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;list-style:none;margin:24px 0 0;padding:0}.way h3{margin-bottom:8px}
+/* Dúvidas */
+.sky{background:var(--sky);color:var(--on);--ink:#0b1c5a;--soft:#0b1c5a;--line:#0b1c5a40;--bg:#fff;--zone:#d8f1fd}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,72px)}
+details{background:#fff;border-radius:18px;margin-bottom:10px;padding:4px 20px}summary{cursor:pointer;font-weight:700;font-size:18px;padding:13px 0}details p{padding-bottom:12px}details .sm{margin-bottom:16px}
+/* Contato */
+.talk{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.talk dl{margin:0;display:grid;gap:18px}.talk dt{color:#c3d3ff}.talk dd a{color:#fff;font:800 clamp(24px,3.3vw,40px)/1.15 "Exo 2",sans-serif;text-decoration:none}.talk dd a:hover{text-decoration:underline}.talk dd a.m{font-size:clamp(18px,2.1vw,26px)}
+.card{background:#fff;border-radius:24px;padding:28px}.card img{width:100%;display:block}
+footer{background:var(--deep);color:#c3d3ff;padding:22px max(5vw,16px);font-size:15px}
+/* Sacola */
+dialog{border:0;padding:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(500px,100vw);max-width:none;background:var(--bg);color:var(--ink);overflow:hidden}
+dialog[open]{display:grid;grid-template-rows:auto 1fr auto;animation:in .4s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{transform:translateX(100%)}}
+dialog::backdrop{background:#061a55b3}
+dialog>div{padding:16px 22px}.top{display:flex;justify-content:space-between;align-items:center;background:var(--sky);color:var(--on)}.top .sm{border-color:#0b1c5a60}
+.mid{overflow-y:auto}.mid h3{margin:22px 0 10px}.mid>h3:first-child{margin-top:0}.mid label{margin-bottom:12px}.mid .two{margin:0;align-items:start}
+.end{border-top:2px solid var(--line)}.end .btn{width:100%}#err{color:light-dark(#b02400,#ffb08a);font-weight:600;min-height:26px;font-size:15px}
+.item{border-top:2px solid var(--line);padding:14px 0;display:grid;gap:10px}
+#toast{position:fixed;left:50%;bottom:22px;translate:-50% 0;background:var(--deep);color:#fff;border-radius:24px;padding:12px 22px;box-shadow:0 8px 30px #0006;opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s;z-index:10;width:max-content;max-width:92vw}#toast.on{opacity:1;transform:none}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 90%}@keyframes rv{from{opacity:.15;transform:translateY(70px) scale(.97)}}}}
+@media(max-width:1000px){header nav{display:none}.way{grid-template-columns:1fr 1fr}.rail b{font-size:28px;min-width:140px}}
+@media(max-width:1200px){.rail{grid-template-columns:auto 1fr}.rail button{font-size:0}}
+@media(max-width:760px){
+header img{height:46px}header{height:64px}.dive{top:64px;height:calc(100svh - 64px)}
+.hero{width:auto;right:16px;top:22px;translate:none}.hero p{font-size:17px;margin:12px 0 18px}
+.ph{width:auto;right:16px;top:auto;bottom:84px;translate:none;padding:18px 20px;border-radius:20px}.ph h2{font-size:28px}.ph p{margin:6px 0 10px;font-size:16px}.ph dl{margin-bottom:12px;gap:8px}
+.rail{gap:8px;bottom:12px}.rail b{font-size:20px;min-width:104px;padding:14px 12px}.rail div{padding:2px 8px}
+.stand,.calc,.fry,.faq,.talk{grid-template-columns:minmax(0,1fr)}#tray{height:320px;min-height:0;order:-1}}
+@media(max-width:760px) and (max-height:700px){.hero .w{display:none}}
+@media(max-width:560px){.live,.way{grid-template-columns:minmax(0,1fr)}.who button{padding:14px}.who strong{font-size:20px}header .btn{padding:8px 14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,dialog[open]{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="in"><a href="#topo" aria-label="Acqua Marinne, início"><img src="img/logo.png" alt="Acqua Marinne, biodiversidade do mar"></a><nav aria-label="Principal"><a href="#criacao">Fases</a><a href="#loja">Loja</a><a href="#calculo">Calcular</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav><button class="btn" data-open>Meu pedido <span class="n" id="n">0</span></button></div><span id="fill"></span></header>
+<main>
+<section id="trip" aria-label="Fases do camarão"><i id="criacao"></i><div class="dive"><canvas id="sea" role="img" aria-label="Camarão mergulhando no mar e crescendo da larva ao prato conforme a rolagem"></canvas>
+<div class="hero" id="topo"><h1>Camarão para quem cria e para quem revende</h1><p>Pós-larvas e juvenis para povoar o seu viveiro. Inteiro, limpo ou cozido para abastecer a sua venda. Monte aqui e feche no WhatsApp.</p><div class="row"><a class="btn" href="#loja">Montar meu pedido</a><a class="btn w" href="#criacao">Mergulhar nas fases</a></div></div>
+<div id="phs"></div><div class="rail" id="rail"><b id="day">Dia 1</b><div id="dots"></div></div></div></section>
+
+<section class="band" id="loja" data-wave="navy"><div class="in"><h2 class="rv">O que a sua empresa precisa?</h2><p class="lead rv">Venda no atacado para pessoa jurídica. Escolha o seu caminho, ajuste a quantidade e coloque na sacola.</p>
+<div class="who" id="who"><button data-k="revenda"><strong>Eu revendo</strong>Peixaria, distribuidora, mercado</button><button data-k="cria"><strong>Eu crio</strong>Fazenda, berçário, viveiro</button></div>
+<div class="stand" id="p-revenda"><div><fieldset><legend>Formato</legend><div class="chips" id="fmt"></div></fieldset><fieldset><legend>Tamanho, em peças inteiras por kg</legend><div class="chips" id="siz"></div></fieldset><div class="big" id="big"></div><p id="use" style="margin-bottom:18px"></p><div class="row"><span class="qty" data-q="kg"></span><button class="btn" id="addc">Pôr na sacola</button></div></div><canvas id="tray" role="img"></canvas></div>
+<div class="live" id="p-cria"><article><canvas id="pl" role="img" aria-label="Pós-larvas transparentes nadando"></canvas><div><h3>Pós-larva PL10 a PL12</h3><p>Cerca de 1 cm, para berçário ou povoamento direto. Vendida viva, por milheiro.</p><div class="row"><span class="qty" data-q="pl"></span><button class="btn" data-add="pl">Pôr na sacola</button></div></div></article><article><canvas id="juv" role="img" aria-label="Camarões juvenis nadando"></canvas><div><h3>Juvenil de 1 g</h3><p>Entra no viveiro já passado pelo berçário e encurta a engorda. Vendido vivo, por milheiro.</p><div class="row"><span class="qty" data-q="juv"></span><button class="btn" data-add="juv">Pôr na sacola</button></div></div></article></div></div></section>
+
+<section class="band navy" id="calculo" data-wave="or"><div class="in"><h2 class="rv">Calcule antes de comprar</h2><div class="calc">
+<div class="rv"><h3>Para revender</h3><div class="two"><label for="ven">Venda por semana (kg)<input class="f" id="ven" type="number" min="1" value="150" inputmode="numeric"></label><label for="sem">Semanas de estoque<input class="f" id="sem" type="number" min="1" value="2" inputmode="numeric"></label></div><div id="kit"></div></div>
+<div class="rv"><h3>Para criar</h3><fieldset><legend>Como você povoa?</legend><div class="chips" id="modo"><button type="button" data-k="direto">Direto no viveiro</button><button type="button" data-k="berc">Berçário e viveiro</button></div></fieldset><div id="berc"><p class="sub">Berçário</p><div class="two"><label for="vb">Volume (m³)<input class="f" id="vb" type="number" min="1" value="120" inputmode="numeric"></label><label for="db">Pós-larvas por m³<input class="f" id="db" type="number" min="1" value="2000" inputmode="numeric"></label><label for="sb">Sobrevivência (%)<input class="f" id="sb" type="number" min="1" max="100" value="85" inputmode="numeric"></label></div><p class="sub">Viveiro</p></div><div class="two"><label for="ar">Área (m²)<input class="f" id="ar" type="number" min="1" value="10000" inputmode="numeric"></label><label for="de"><span id="del">Pós-larvas por m²</span><input class="f" id="de" type="number" min="1" value="20" inputmode="numeric"></label><label for="so">Sobrevivência (%)<input class="f" id="so" type="number" min="1" max="100" value="70" inputmode="numeric"></label><label for="pf">Peso na despesca (g)<input class="f" id="pf" type="number" min="1" value="12" inputmode="numeric"></label></div><div id="far"></div><p class="note">Estimativa simples. O resultado varia com aeração, salinidade, manejo e sanidade.</p></div></div></div></section>
+
+<section class="band or" id="ponto" data-wave="bg"><div class="in fry"><canvas id="fry" role="img"></canvas><div class="rv"><h2>Ensine o ponto ao seu cliente</h2><p class="lead">Quem acerta em casa volta para comprar. Reto está cru, em C está no ponto, fechado em O passou.</p><label for="min" style="margin-top:24px">Tempo na frigideira quente</label><input type="range" id="min" min="0" max="6" step="0.1" value="2.7"><div class="marks" aria-hidden="true"><span>Cru</span><span>No ponto</span><span>Passou</span></div><output id="say" for="min"></output><p style="font-size:15px">Para camarão médio descascado, virado na metade.</p></div></div></section>
+
+<section class="band" id="entrega" data-wave="sky"><div class="in"><h2 class="rv">Do pedido à descarga</h2><div class="road" id="road" aria-hidden="true"><svg viewBox="0 0 130 70"><rect x="2" y="8" width="84" height="48" rx="6" fill="#22b1ec"/><path d="M12 38q17-14 33 0t33 0v10H12z" fill="#fff"/><path d="M90 22h20l16 18v16H90z" fill="#ff7a0a"/><path d="M96 28h12l9 11H96z" fill="#fff"/><g fill="#061a55"><circle cx="26" cy="58" r="11"/><circle cx="104" cy="58" r="11"/></g><g fill="#fff"><circle cx="26" cy="58" r="4"/><circle cx="104" cy="58" r="4"/></g></svg></div>
+<ol class="way"><li class="rv"><h3>Você monta</h3><p>Escolha produto, tamanho e volume. Junte as dúvidas na mesma sacola.</p></li><li class="rv"><h3>Nós cotamos</h3><p>O preço muda com a safra e o tamanho. Você recebe valor, frete e data pelo WhatsApp.</p></li><li class="rv"><h3>A carga sai</h3><p>Congelado a −18 °C, fresco no gelo perto de 0 °C, vivos em água com oxigênio.</p></li><li class="rv"><h3>Você confere</h3><p>Nota fiscal e lote em toda carga. Vivo viaja com GTA; processado, com selo de inspeção.</p></li></ol></div></section>
+
+<section class="band sky" id="duvidas" data-wave="navy"><div class="in faq"><div><h2 class="rv">Ficou com dúvida? Leve junto</h2><p class="lead" style="margin-bottom:22px">Sua pergunta entra na sacola e chega à nossa equipe junto com o pedido.</p><form id="ask"><label for="q">Sua pergunta<textarea class="f" id="q" rows="3" placeholder="Ex.: entregam na minha cidade?"></textarea></label><button class="btn" style="margin-top:12px">Juntar à sacola</button></form></div><div id="faq"></div></div></section>
+
+<section class="band navy" id="contato" style="padding-bottom:clamp(56px,8vw,112px)"><div class="in talk"><div><h2 style="margin-bottom:28px">Fale com a Acqua Marinne</h2><dl><div><dt>WhatsApp e telefone</dt><dd><a href="https://wa.me/558520284444?text=Ol%C3%A1%2C%20Acqua%20Marinne!%20Vim%20pelo%20site%20e%20quero%20falar%20com%20voc%C3%AAs." target="_blank" rel="noopener">(85) 2028-4444</a></dd></div><div><dt>Telefone</dt><dd><a href="tel:+558520284400">(85) 2028-4400</a></dd></div><div><dt>E-mail</dt><dd><a class="m" href="mailto:adm.acquamarinne@gmail.com">adm.acquamarinne@gmail.com</a></dd></div></dl></div><div class="card rv"><img src="img/logo.png" alt=""><button class="btn" data-open style="width:100%;margin-top:24px">Abrir meu pedido</button></div></div></section></main>
+<footer><div class="in">Volumes mínimos e condições de entrega são confirmados na cotação.</div></footer>
+
+<dialog id="bag" aria-labelledby="bt"><div class="top"><h3 id="bt">Meu pedido</h3><button class="sm" id="shut">Fechar</button></div><div class="mid"><h3>Produtos</h3><div id="list"></div><h3>Dúvidas</h3><div id="qs"></div>
+<form id="form"><h3>Sua empresa</h3><label for="nome">Seu nome<input class="f" id="nome" autocomplete="name" required></label><div class="two"><label for="emp">Empresa<input class="f" id="emp" autocomplete="organization" required></label><label for="cnpj">CNPJ (opcional)<input class="f" id="cnpj" inputmode="numeric"></label><label for="cid">Cidade e estado<input class="f" id="cid" required></label><label for="dat">Entrega desejada<input class="f" id="dat" type="date"></label></div><label for="obs">Observações<textarea class="f" id="obs" rows="2"></textarea></label></form>
+<details style="background:var(--zone)"><summary>Ver a mensagem que será enviada</summary><p id="msg" style="white-space:pre-wrap;overflow-wrap:anywhere"></p><button class="sm" id="copy">Copiar</button></details></div>
+<div class="end"><div id="err" role="alert"></div><a class="btn" id="wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.6 14c-.2.700-1.400 1.300-2 1.400-.5 0-1.100.1-3.600-.9-3-1.300-4.900-4.400-5-4.600-.2-.2-1.200-1.600-1.200-3s.8-2.200 1-2.500c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .7.500l.9 2.100c.1.200 0 .4-.1.500l-.6.8c-.1.200-.3.300-.1.600.200.3.8 1.300 1.700 2.100 1.200 1 2.100 1.400 2.400 1.500.3.1.500.1.600-.1l.9-1.100c.2-.3.4-.2.700-.1l2 1c.3.100.5.200.500.300.1.200.1.700-.1 1.800z"/></svg>Finalizar no WhatsApp</a></div></dialog>
+<div id="toast" role="status"></div>
+<script src="shrimp.js"></script><script src="site.js"></script>
+</body></html>
