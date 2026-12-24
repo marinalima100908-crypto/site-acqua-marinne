@@ -23,7 +23,7 @@ const scene=(id,fn)=>{const cv=$(id),s={cv,live:true,on:false,draw:t=>{if(cv.cli
 const ST=[
 ['Náuplio','Sai do ovo no laboratório e nada em direção à luz, vivendo da própria reserva. Tudo começa com matrizes bem cuidadas.','Tamanho','0,5 mm','Alimento','Reserva do ovo',1],
 ['Zoea','Abre os olhos e começa a filtrar algas. É a fase mais delicada, com água, luz e temperatura vigiadas.','Tamanho','1 a 2,5 mm','Alimento','Microalgas',3],
-['Misis','O corpo já lembra um camarão. Nada de cabeça para baixo e caça os primeiros crustáceos.','Tamanho','3 a 4,5 mm','Alimento','Algas e artêmia',7],
+['Mysis','O corpo já lembra um camarão. Nada de cabeça para baixo e caça os primeiros crustáceos.','Tamanho','3 a 4,5 mm','Alimento','Algas e artêmia',7],
 ['Pós-larva','Pronta para deixar o laboratório. É aqui que começa o ciclo de quem cria.','Tamanho','Cerca de 1 cm','Vai para','Berçário ou viveiro',20,'pl','Comprar pós-larvas'],
 ['Juvenil','Sai do berçário mais resistente e ocupa o viveiro por menos tempo.','Tamanho','5 cm e 1 g','Vai para','Engorda',45,'juv','Comprar juvenis'],
 ['Engorda','Troca de casca e ganha peso toda semana. Oxigênio e água boa decidem o resultado da safra.','Tamanho','12 cm e 12 g','Alimento','Ração e viveiro',100],
